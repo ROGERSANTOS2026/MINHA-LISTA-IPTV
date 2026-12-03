@@ -147,5 +147,8 @@ https://cdn-sp2.satlabscloud.com.br/HBO_MUNDI_HD/index.m3u8?token=ulDZjn1kAAan1k
 https://cdn-aovivo-atualplay.nxtv.com.br/AXN/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", SPACE
 https://cdn-aovivo-atualplay.nxtv.com.br/SPACE/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", RACER BRASIL
+https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m3u8
+
 
 
