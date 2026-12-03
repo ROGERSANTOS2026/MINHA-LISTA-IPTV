@@ -71,6 +71,8 @@ https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 https://cdn-sp2.satlabscloud.com.br/BAND_NEWS_HD/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
 #EXTINF:0 type="stream" channelId="0000", CARTOON NETWORK
 https://cdn-5.nxplay.com.br/CARTOON_NETWORK/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", CARTOONITO
+https://cdn-aovivo-atualplay.nxtv.com.br/CARTOONITO/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", HISTORY
 https://cdn-5.nxplay.com.br/HISTORY/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", HISTORY 2
