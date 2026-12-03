@@ -89,6 +89,8 @@ https://cdn-5.nxplay.com.br/DISCOVERY_WORLD/playlist.m3u8
 https://cdn-5.nxplay.com.br/DISCOVERY_KIDS/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", ID
 https://cdn-5.nxplay.com.br/DISCOVERY_ID/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", TNT
+https://cdn-aovivo-atualplay.nxtv.com.br/TNT/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", ANIMAL PLANET
 https://cdn-5.nxplay.com.br/ANIMAL_PLANET/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", TOONCAST
