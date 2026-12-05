@@ -33,6 +33,8 @@ https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:0 type="stream" channelId="1333", RED BULL TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:0 type="stream" channelId="1333", NATURE MOMENTS
+https://amg01576-amg01576c2-plex-us-11428.playouts.now.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", NATURE TIME BR
 https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", NATURE TIME
