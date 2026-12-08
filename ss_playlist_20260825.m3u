@@ -21,8 +21,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5410
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
 #EXTINF:0 type="stream" channelId="0000", DESENHOS 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2179
-#EXTINF:0 type="stream" channelId="0000", DESENHOS 2
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=2180
 #EXTINF:0 type="stream" channelId="4458", SONY ONE CLASSIC
 https://spt-sonyoneclassicas-1-br.lg.wurl.tv/playlist.m3u8
 #EXTINF:0 type="stream" channelId="2007", SONY ONE EMOÇÕES
