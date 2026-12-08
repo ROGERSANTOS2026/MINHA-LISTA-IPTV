@@ -70,7 +70,7 @@ https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 #EXTINF:0 type="stream" channelId="0000", BAND NEWS
 https://cdn-aovivo-atualplay.nxtv.com.br/BAND_NEWS/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", CARTOON NETWORK
-https://cdn-5.nxplay.com.br/CARTOON_NETWORK/playlist.m3u8
+https://cdn-aovivo-atualplay.nxtv.com.br/CARTOON_NETWORK/tracks-v2a1/mono.ts.m3u8?token=ff3ca6a3-1f5e-4ad2-a2fc-609daadc8b88
 #EXTINF:0 type="stream" channelId="0000", CARTOONITO
 https://cdn-aovivo-atualplay.nxtv.com.br/CARTOONITO/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", HISTORY
