@@ -20,7 +20,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5410
 #EXTINF:0 type="stream" channelId="0000", RUNTIME ROMANCE
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
 #EXTINF:0 type="stream" channelId="4458", SONY ONE CLASSIC
-https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/3000.m3u8
+https://spt-sonyoneclassicas-1-br.lg.wurl.tv/playlist.m3u8
 #EXTINF:0 type="stream" channelId="2007", SONY ONE EMOÇÕES
 https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/2000.m3u8
 #EXTINF:0 type="stream" channelId="0000", MOVIESPHERE
