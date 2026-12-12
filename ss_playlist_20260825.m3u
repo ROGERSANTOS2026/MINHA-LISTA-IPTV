@@ -155,5 +155,7 @@ https://origin-01.bariguitelecom.com.br/ADULT_SWIM/tracks-v1a1/mono.ts.m3u8
 https://origin-01.bariguitelecom.com.br/LIFETIME/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", REDETV
 https://origin-01.bariguitelecom.com.br/REDE_TV/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="0000", MINISTÉRIO INFANTIL
+https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 
 
