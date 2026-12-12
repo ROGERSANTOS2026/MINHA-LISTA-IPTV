@@ -93,6 +93,8 @@ https://cdn-5.nxplay.com.br/DISCOVERY_WORLD/playlist.m3u8
 https://cdn-5.nxplay.com.br/DISCOVERY_KIDS/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", ID
 https://cdn-5.nxplay.com.br/DISCOVERY_ID/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", TLC
+https://origin-01.bariguitelecom.com.br/TLC_HD/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", TNT
 https://cdn-aovivo-atualplay.nxtv.com.br/TNT/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", WARNER
@@ -136,6 +138,11 @@ https://cdn-aovivo-atualplay.nxtv.com.br/SPACE/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", RACER BRASIL
 https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", BAND
-https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
+https://origin-01.bariguitelecom.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", CANDLE LIGHT MEDIA
 https://candlelightmedia-sparklightlove-3-br.plex.wurl.tv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", GLOBO SP
+https://origin-01.bariguitelecom.com.br/GLOBO_SP/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="0000", RECORD
+https://origin-01.bariguitelecom.com.br/RECORD_SP/tracks-v1a1/mono.ts.m3u8
+
