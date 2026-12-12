@@ -147,8 +147,6 @@ https://origin-01.bariguitelecom.com.br/GLOBO_SP/tracks-v1a1/mono.ts.m3u8
 https://origin-01.bariguitelecom.com.br/RECORD_SP/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", CINEMAX
 https://origin-01.bariguitelecom.com.br/CINEMAX/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", ID
-https://origin-01.bariguitelecom.com.br/DISCOVERY_ID/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", HGTV
 https://origin-01.bariguitelecom.com.br/HGTV/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", ADULT SWIM
