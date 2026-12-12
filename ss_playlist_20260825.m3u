@@ -94,7 +94,7 @@ https://cdn-5.nxplay.com.br/DISCOVERY_KIDS/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", ID
 https://cdn-5.nxplay.com.br/DISCOVERY_ID/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", TLC
-https://origin-01.bariguitelecom.com.br/TLC_HD/tracks-v1a1/mono.ts.m3u8
+https://origin-01.bariguitelecom.com.br/TLC/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", TNT
 https://cdn-aovivo-atualplay.nxtv.com.br/TNT/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", WARNER
