@@ -163,3 +163,5 @@ https://origin-01.bariguitelecom.com.br/YUPI/tracks-v1a1/mono.ts.m3u8
 https://origin-01.bariguitelecom.com.br/FUTURA/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", WOOHOO
 https://origin-01.bariguitelecom.com.br/WOOHOO/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="0000", CARAS TV
+https://prf-crstv-h0abk2sxh.otteravision.com/prf/crstv/crstv_1080.m3u8
