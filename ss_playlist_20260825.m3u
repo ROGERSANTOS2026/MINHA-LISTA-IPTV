@@ -119,9 +119,6 @@ https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991
 https://starlite.best/api/stream/hunt/hunt/livetv.epg/cnn.international.north.america.us.m3u8
 #EXTINF:0 type="stream" channelId="0000", TV BRASIL
 https://tvbrasil-stream.ebc.com.br/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", CANAL GOV
-https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", CANAL EDUCAÇÃO
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", JOVEM PAN
 https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist720-p.m3u8
@@ -141,10 +138,6 @@ https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m
 https://origin-01.bariguitelecom.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", CANDLE LIGHT MEDIA
 https://candlelightmedia-sparklightlove-3-br.plex.wurl.tv/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", GLOBO SP
-https://origin-01.bariguitelecom.com.br/GLOBO_SP/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", RECORD
-https://origin-01.bariguitelecom.com.br/RECORD_SP/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", CINEMAX
 https://origin-01.bariguitelecom.com.br/CINEMAX/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", HGTV
@@ -153,16 +146,8 @@ https://origin-01.bariguitelecom.com.br/HGTV/tracks-v1a1/mono.ts.m3u8
 https://origin-01.bariguitelecom.com.br/ADULT_SWIM/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", LIFETIME
 https://origin-01.bariguitelecom.com.br/LIFETIME/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", REDETV
-https://origin-01.bariguitelecom.com.br/REDE_TV/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", MINISTÉRIO INFANTIL
-https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", YUPI
 https://origin-01.bariguitelecom.com.br/YUPI/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", FUTURA
-https://origin-01.bariguitelecom.com.br/FUTURA/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", WOOHOO
-https://origin-01.bariguitelecom.com.br/WOOHOO/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", CARAS TV
 https://prf-crstv-h0abk2sxh.otteravision.com/prf/crstv/crstv_1080.m3u8
 #EXTINF:0 type="stream" channelId="0000", NICKTOONS
