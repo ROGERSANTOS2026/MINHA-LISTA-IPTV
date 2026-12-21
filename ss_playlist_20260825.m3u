@@ -115,11 +115,6 @@ https://redebrasil.nuvemplay.live/hls/stream.m3u8
 https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/stream04/streamPlaylist.m3u8
 #EXTINF:0 type="stream" channelId="0000", CNN USA
 https://starlite.best/api/stream/hunt/hunt/livetv.epg/cnn.international.north.america.us.m3u8
-#EXTINF:0 type="stream" channelId="0000", TV BRASIL
-https://tvbrasil-stream.ebc.com.br/index.m3u8
-https://canaleducacao-stream.ebc.com.br/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", JOVEM PAN
-https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist720-p.m3u8
 #EXTINF:0 type="stream" channelId="0000", CNN BR
 https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
 #EXTINF:0 type="stream" channelId="0000", URBAN KIDS
