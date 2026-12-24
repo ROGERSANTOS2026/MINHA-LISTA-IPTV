@@ -125,8 +125,6 @@ https://cdn-aovivo-atualplay.nxtv.com.br/AXN/index.m3u8
 https://cdn-aovivo-atualplay.nxtv.com.br/SPACE/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", RACER BRASIL
 https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", BAND
-https://origin-01.bariguitelecom.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", CANDLE LIGHT MEDIA
 https://candlelightmedia-sparklightlove-3-br.plex.wurl.tv/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", CINEMAX
