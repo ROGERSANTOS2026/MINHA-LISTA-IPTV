@@ -33,8 +33,6 @@ https://samsunguk-moviesphereuk-samsung-uk-s7xaa.amagi.tv/playlist/samsunguk-mov
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTwOMY2QbeCGYfqz7kDEH2DiavgnGvgOefS21V09OZZA&s=10", CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
-#EXTINF:0 type="stream" channelId="1333", RED BULL TV
-https://play.redbull.com/main/v1/rbtv/es_CL/cl/personal_computer/http/rrn:content:video-channels:f4aa4fe4-5ce6-4b1c-a60b-abc6f21f16d0.m3u8?device_group=group_5
 #EXTINF:0 type="stream" channelId="1333", RED BULL BR
 https://freqsyndlin.redbull.com/1026/rbtv/hls/avc/playlist.m3u8
 #EXTINF:0 type="stream" channelId="1333", RED BULL EUA
@@ -151,6 +149,3 @@ https://prf-crstv-h0abk2sxh.otteravision.com/prf/crstv/crstv_1080.m3u8
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", NICK
 https://x1colegal.com/hls/0/stream.m3u8
-#EXTINF:0 type="stream" channelId="0000", YEEAAH
-https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8
-
