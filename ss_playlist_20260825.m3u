@@ -147,3 +147,5 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/0b78b33e427
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/d2e9f2169fab45528fa125f7b2d55927/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", VEJA TV
 https://gpa-vja.otteravision.com/gpa/vja/vja_1080.m3u8
+#EXTINF:0 type="stream" channelId="0000", ESPN
+https://cdn-1.netplaygo.com.br/ESPN/tracks-v2a1/mono.m3u8
