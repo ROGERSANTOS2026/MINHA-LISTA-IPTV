@@ -141,3 +141,5 @@ https://origin-01.bariguitelecom.com.br/YUPI/tracks-v1a1/mono.ts.m3u8
 https://prf-crstv-h0abk2sxh.otteravision.com/prf/crstv/crstv_1080.m3u8
 #EXTINF:0 type="stream" channelId="0000", CNBC BR
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/manifest_abr/0d983e52-2555-4564-a9d0-bbe8472c1e6b/946cafd578f628eba5b742ec27dd1e98/8.m3u8
+#EXTINF:0 type="stream" channelId="0000", GETV
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/0b78b33e42744cf69addf997b9cd4d2e/manifest_abr/4cc71e3b-4041-4e16-9db2-2305674dce53/946cafd578f628eba5b742ec27dd1e98/8.m3u8
