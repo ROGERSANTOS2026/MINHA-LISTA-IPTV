@@ -149,3 +149,9 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/d2e9f2169fa
 https://gpa-vja.otteravision.com/gpa/vja/vja_1080.m3u8
 #EXTINF:0 type="stream" channelId="0000", ESPN
 https://cdn-1.netplaygo.com.br/ESPN/tracks-v2a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="0000", ESPN 2
+https://cdn-1.netplaygo.com.br/ESPN_2/tracks-v2a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="0000", ESPN 3
+https://cdn-1.netplaygo.com.br/ESPN_3/tracks-v2a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="0000", ESPN 5
+https://cdn-1.netplaygo.com.br/ESPN_5/tracks-v2a1/mono.m3u8
