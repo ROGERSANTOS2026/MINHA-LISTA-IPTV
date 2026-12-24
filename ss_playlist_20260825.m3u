@@ -19,7 +19,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5410
 #EXTINF:0 type="stream" channelId="0000", RUNTIME ROMANCE
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
-#EXTINF:0 type="stream" channelId="0000", DESENHOS 1
+#EXTINF:0 type="stream" channelId="0000", BERNARD
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2179
 #EXTINF:0 type="stream" channelId="4458", SONY ONE CLASSIC
 https://spt-sonyoneclassicas-1-br.lg.wurl.tv/playlist.m3u8
@@ -33,6 +33,8 @@ https://samsunguk-moviesphereuk-samsung-uk-s7xaa.amagi.tv/playlist/samsunguk-mov
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTwOMY2QbeCGYfqz7kDEH2DiavgnGvgOefS21V09OZZA&s=10", CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:0 type="stream" channelId="1333", CLUBBING TV
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/chunks.m3u8
 #EXTINF:0 type="stream" channelId="1333", RED BULL BR
 https://freqsyndlin.redbull.com/1026/rbtv/hls/avc/playlist.m3u8
 #EXTINF:0 type="stream" channelId="1333", RED BULL EUA
