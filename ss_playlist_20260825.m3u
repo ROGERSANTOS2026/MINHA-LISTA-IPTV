@@ -151,3 +151,6 @@ https://prf-crstv-h0abk2sxh.otteravision.com/prf/crstv/crstv_1080.m3u8
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", NICK
 https://x1colegal.com/hls/0/stream.m3u8
+#EXTINF:0 type="stream" channelId="0000", YEEAAH
+https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8
+
