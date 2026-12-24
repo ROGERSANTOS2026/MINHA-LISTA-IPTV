@@ -139,5 +139,5 @@ https://origin-01.bariguitelecom.com.br/LIFETIME/tracks-v1a1/mono.ts.m3u8
 https://origin-01.bariguitelecom.com.br/YUPI/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="0000", CARAS TV
 https://prf-crstv-h0abk2sxh.otteravision.com/prf/crstv/crstv_1080.m3u8
-#EXTINF:0 type="stream" channelId="0000", SONY CHANNEL 
-https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F170.83.16.50%2FSONY_CHANNEL%2Findex.m3u8&sid=7r2m7psyx1my23mtn6
+#EXTINF:0 type="stream" channelId="0000", CNBC BR
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/manifest_abr/0d983e52-2555-4564-a9d0-bbe8472c1e6b/946cafd578f628eba5b742ec27dd1e98/1.m3u8
