@@ -29,7 +29,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
 https://samsunguk-moviesphereuk-samsung-uk-s7xaa.amagi.tv/playlist/samsunguk-moviesphereuk-samsung-uk/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", MY TIME MOVIE
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTwOMY2QbeCGYfqz7kDEH2DiavgnGvgOefS21V09OZZA&s=10", CINDIE TV
+#EXTINF:0 type="stream" channelId="0000", CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:0 type="stream" channelId="1333", CLUBBING TV
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/chunks.m3u8
