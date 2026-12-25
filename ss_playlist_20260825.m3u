@@ -165,3 +165,5 @@ https://cdn-1.netplaygo.com.br/SONY_CHANNEL/tracks-v2a1/mono.m3u8
 https://cdn-1.netplaygo.com.br/E_BRASIL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="0000", AMC
 https://cdn-1.netplaygo.com.br/AMC_BRASIL/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="0000", CNN ORIGINALS
+https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
