@@ -1,146 +1,68 @@
 #EXTM3U
-#EXTINF:0 type="stream" channelId="2433", SBT
-https://aovivo.maissbt.com/indexMobile.m3u8
-#EXTINF:0 type="stream" channelId="0000", SBT NEWS
-https://sbtnews.maissbt.com/3.m3u8
-#EXTINF:0 type="stream" channelId="0000", RECORD NEWS
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=7359
-#EXTINF:0 type="stream" channelId="0000", RUNTIME AÇÃO
-https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
-#EXTINF:0 type="stream" channelId="0000", RUNTIME CRIME
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864
-#EXTINF:0 type="stream" channelId="0000", RUNTIME FILMES&TV 
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153
-#EXTINF:0 type="stream" channelId="0000", RUNTIME ESPANTO
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865
-#EXTINF:0 type="stream" channelId="0000", RUNTIME COMÉDIA
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
-#EXTINF:0 type="stream" channelId="0000", RUNTIME FAMÍLIA
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5410
-#EXTINF:0 type="stream" channelId="0000", RUNTIME ROMANCE
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
-#EXTINF:0 type="stream" channelId="4458", SONY ONE CLASSIC
-https://spt-sonyoneclassicas-1-br.lg.wurl.tv/playlist.m3u8
-#EXTINF:0 type="stream" channelId="2007", SONY ONE EMOÇÕES
-https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/2000.m3u8
-#EXTINF:0 type="stream" channelId="0000", MOVIESPHERE
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
-#EXTINF:0 type="stream" channelId="0000", MOVIESPHERE USA
-https://samsunguk-moviesphereuk-samsung-uk-s7xaa.amagi.tv/playlist/samsunguk-moviesphereuk-samsung-uk/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", MY TIME MOVIE
-https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
-#EXTINF:0 type="stream" channelId="0000", CINDIE TV
-https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
-#EXTINF:0 type="stream" channelId="1333", RED BULL BR
-https://freqsyndlin.redbull.com/1026/rbtv/hls/avc/playlist.m3u8
-#EXTINF:0 type="stream" channelId="1333", RED BULL EUA
-https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
-#EXTINF:0 type="stream" channelId="1333", NATURE MOMENTS
-https://amg01576-amg01576c2-plex-us-11428.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", NATURE TIME BR
-https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", NATURE TIME
-https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/ts-eu-w1-n2/playlist/amg00090-blueantmedia-naturetime-samsungfr/cb553d19726c678b98d43e67d8ef41a6da243cfc087a8d6933fb4b926bc10f41edbdf0c8fd38ad173f8f57d667656b554d66cf1cda7d1fc7c07ab141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7251db80148b61299bce8c37683f03409a5e5afba358b1ebe60e40893fa4b71a55c32c44e09f43c8821ca689d7099a5ed023f115c997f6d88719868ef3dc986d935c83e5911ce3e25ba18b3b94c89b73309003502c7c66c7d35d7ad35efc2a7053edebc3ff44f216dc8026801a47d3e226fce542e349b808b44283aca4ba9d39298976773a134584c3dafadd3037b874faaea9f97a6f8de41d7b53830ab2477c68c6a99b46ccab9df1c75df3be448ed68f313c336569751f27aaead654ebcaf18a34414f2c37038962929b78d726e7bcc9a41d0c53574da196548bd3970e702a77d7d10594300996e8cb9b8758049c345b0bbc358d0a4b3c8264253cc43de996395b8c24218c2172ae0b62ce11aaf864de8fefc82a77f5d2ce49fa2fc8b009d9f94be94e344b0dbef7630e111f3380a036436039f044e2d2d8e8385c53bbb99ea8b238526e1a1f400386e7a75fa8f485437b31ce5c216c716a65b50cc466d205094d6eea16c1a30471c529126f81833a4e517899d8bbe3d0812a250da919649b8e48b81104fb11f2f7520ed32450ff41/77/1920x1080_4716800/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", STINGRAY SPA
-https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:0 type="stream" channelId="3192", BBC EARTH
-https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
-#EXTINF:0 type="stream" channelId="3126", TRACE BRAZUCA
-https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
-#EXTINF:0 type="stream" channelId="1724", TRACE URBAN UK
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", GEEKDOT
-https://stream.ichibansys.com:3764/hybrid/play.m3u8
-#EXTINF:0 type="stream" channelId="0000", ADRENALINA PURA
-https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/1080p-pt-cc/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", PLAYTV
-https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8
-#EXTINF:0 type="stream" channelId="352", DW ENGLISH
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8
-#EXTINF:0 type="stream" channelId="118", BBC
-https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:0 type="stream" channelId="363", ALJAZEERA
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:0 type="stream" channelId="363", CBS NEWS
-https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", DREAMWORKS
-https://cdn-1.netplaygo.com.br/DREAMWORKS/tracks-v1a1/mono.m3u8
-#EXTINF:0 type="stream" channelId="0000", CAZETV
-https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", BOB ESPONJA
-https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
+#EXTINF:0 type="stream" channelId="0000", ADULT SWIM
+https://origin-01.bariguitelecom.com.br/ADULT_SWIM/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="0000", ADRENALINA PURA
+https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/1080p-pt-cc/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", AMC
+https://cdn-1.netplaygo.com.br/AMC_BRASIL/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="0000", ANIMAL PLANET
+https://cdn-5.nxplay.com.br/ANIMAL_PLANET/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", AXN
+https://cdn-aovivo-atualplay.nxtv.com.br/AXN/index.m3u8
 #EXTINF:0 type="stream" channelId="0000", BAND NEWS
 https://cdn-aovivo-atualplay.nxtv.com.br/BAND_NEWS/index.m3u8
+#EXTINF:0 type="stream" channelId="118", BBC
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:0 type="stream" channelId="3192", BBC EARTH
+https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", BOB ESPONJA
+https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
+#EXTINF:0 type="stream" channelId="0000", CANAL UOL
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/d2e9f2169fab45528fa125f7b2d55927/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", CANDLE LIGHT MEDIA
+https://candlelightmedia-sparklightlove-3-br.plex.wurl.tv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", CARAS TV
+https://prf-crstv-h0abk2sxh.otteravision.com/prf/crstv/crstv_1080.m3u8
 #EXTINF:0 type="stream" channelId="0000", CARTOON NETWORK
 https://cdn-aovivo-atualplay.nxtv.com.br/CARTOON_NETWORK/tracks-v2a1/mono.ts.m3u8?token=ff3ca6a3-1f5e-4ad2-a2fc-609daadc8b88
 #EXTINF:0 type="stream" channelId="0000", CARTOONITO
 https://cdn-aovivo-atualplay.nxtv.com.br/CARTOONITO/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", HISTORY
-https://cdn-5.nxplay.com.br/HISTORY/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", HISTORY 2
-https://cdn-5.nxplay.com.br/HISTORY_2/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", CAZETV
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", CINEMAX
+https://origin-01.bariguitelecom.com.br/CINEMAX/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="0000", CINDIE TV
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:0 type="stream" channelId="363", CBS NEWS
+https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", CNN BR
+https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
+#EXTINF:0 type="stream" channelId="0000", CNN USA
+https://starlite.best/api/stream/hunt/hunt/livetv.epg/cnn.international.north.america.us.m3u8
+#EXTINF:0 type="stream" channelId="0000", CNN ORIGINALS
+https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", CNBC BR
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/manifest_abr/0d983e52-2555-4564-a9d0-bbe8472c1e6b/946cafd578f628eba5b742ec27dd1e98/8.m3u8
 #EXTINF:0 type="stream" channelId="0000", DISCOVERY
 https://cdn-5.nxplay.com.br/DISCOVERY_CHANNEL/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", DISCOVERY SCIENCE
-https://cdn-5.nxplay.com.br/DISCOVERY_SCIENCE/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", DISCOVERY KIDS
+https://cdn-5.nxplay.com.br/DISCOVERY_KIDS/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", DISCOVERY H&H
 https://cdn-5.nxplay.com.br/DISCOVERY_HH/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", DISCOVERY SCIENCE
+https://cdn-5.nxplay.com.br/DISCOVERY_SCIENCE/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", DISCOVERY THEATER
 https://cdn-5.nxplay.com.br/DISCOVERY_THEATER/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", DISCOVERY WORLD
 https://cdn-5.nxplay.com.br/DISCOVERY_WORLD/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", DISCOVERY KIDS
-https://cdn-5.nxplay.com.br/DISCOVERY_KIDS/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", INVESTIGAÇÃO ID
-https://cdn-5.nxplay.com.br/DISCOVERY_ID/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", TLC
-https://origin-01.bariguitelecom.com.br/TLC/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", TNT
-https://cdn-aovivo-atualplay.nxtv.com.br/TNT/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", WARNER
-https://cdn-aovivo-atualplay.nxtv.com.br/WARNER_CHANNEL/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", ANIMAL PLANET
-https://cdn-5.nxplay.com.br/ANIMAL_PLANET/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", TOONCAST
-https://cdn-5.nxplay.com.br/TOONCAST/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", FOX NEWS
-https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", NHK
-https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:0 type="stream" channelId="0000", SKY NEWS
-https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/stream04/streamPlaylist.m3u8
-#EXTINF:0 type="stream" channelId="0000", CNN USA
-https://starlite.best/api/stream/hunt/hunt/livetv.epg/cnn.international.north.america.us.m3u8
-#EXTINF:0 type="stream" channelId="0000", CNN BR
-https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
-#EXTINF:0 type="stream" channelId="0000", URBAN KIDS
-https://cdn-aovivo-atualplay.nxtv.com.br/URBAN_KIDS/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", URBAN OTAKU
-https://cdn-aovivo-atualplay.nxtv.com.br/URBAN_OTAKU/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", AXN
-https://cdn-aovivo-atualplay.nxtv.com.br/AXN/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", SPACE
-https://cdn-aovivo-atualplay.nxtv.com.br/SPACE/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", RACER BRASIL
-https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", CANDLE LIGHT MEDIA
-https://candlelightmedia-sparklightlove-3-br.plex.wurl.tv/playlist.m3u8
-#EXTINF:0 type="stream" channelId="0000", CINEMAX
-https://origin-01.bariguitelecom.com.br/CINEMAX/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", HGTV
-https://origin-01.bariguitelecom.com.br/HGTV/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", ADULT SWIM
-https://origin-01.bariguitelecom.com.br/ADULT_SWIM/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", LIFETIME
-https://origin-01.bariguitelecom.com.br/LIFETIME/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", YUPI
-https://origin-01.bariguitelecom.com.br/YUPI/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" channelId="0000", CARAS TV
-https://prf-crstv-h0abk2sxh.otteravision.com/prf/crstv/crstv_1080.m3u8
-#EXTINF:0 type="stream" channelId="0000", CNBC BR
-https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/manifest_abr/0d983e52-2555-4564-a9d0-bbe8472c1e6b/946cafd578f628eba5b742ec27dd1e98/8.m3u8
-#EXTINF:0 type="stream" channelId="0000", CANAL UOL
-https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/d2e9f2169fab45528fa125f7b2d55927/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", DREAMWORKS
+https://cdn-1.netplaygo.com.br/DREAMWORKS/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="352", DW ENGLISH
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8
+#EXTINF:0 type="stream" channelId="0000", E!
+https://cdn-1.netplaygo.com.br/E_BRASIL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="0000", ESPN
 https://cdn-1.netplaygo.com.br/ESPN/tracks-v2a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="0000", ESPN 2
@@ -151,17 +73,95 @@ https://cdn-1.netplaygo.com.br/ESPN_3/tracks-v2a1/mono.m3u8
 https://cdn-1.netplaygo.com.br/ESPN_4/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="0000", ESPN 5
 https://cdn-1.netplaygo.com.br/ESPN_5/tracks-v2a1/mono.m3u8
-#EXTINF:0 type="stream" channelId="0000", TRAVEL+
-https://origin-fast.b-cdn.net/TRAVEL_PLUS/index.m3u8
-#EXTINF:0 type="stream" channelId="0000", FIT DANCE
-https://cdn-1.netplaygo.com.br/FIT_DANCE/tracks-v1a1/mono.m3u8
-#EXTINF:0 type="stream" channelId="0000", SONY CHANNEL
-https://cdn-1.netplaygo.com.br/SONY_CHANNEL/tracks-v2a1/mono.m3u8
-#EXTINF:0 type="stream" channelId="0000", E!
-https://cdn-1.netplaygo.com.br/E_BRASIL/tracks-v1a1/mono.m3u8
-#EXTINF:0 type="stream" channelId="0000", AMC
-https://cdn-1.netplaygo.com.br/AMC_BRASIL/tracks-v1a1/mono.m3u8
-#EXTINF:0 type="stream" channelId="0000", CNN ORIGINALS
-https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
 #EXTINF:0 type="stream" channelId="0000", FILM RISE ANIME
 https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
+#EXTINF:0 type="stream" channelId="0000", FIT DANCE
+https://cdn-1.netplaygo.com.br/FIT_DANCE/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="0000", FOX NEWS
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", GEEKDOT
+https://stream.ichibansys.com:3764/hybrid/play.m3u8
+#EXTINF:0 type="stream" channelId="0000", HISTORY
+https://cdn-5.nxplay.com.br/HISTORY/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", HISTORY 2
+https://cdn-5.nxplay.com.br/HISTORY_2/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", HGTV
+https://origin-01.bariguitelecom.com.br/HGTV/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="0000", INVESTIGAÇÃO ID
+https://cdn-5.nxplay.com.br/DISCOVERY_ID/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", LIFETIME
+https://origin-01.bariguitelecom.com.br/LIFETIME/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="1333", NATURE MOMENTS
+https://amg01576-amg01576c2-plex-us-11428.playouts.now.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", NATURE TIME BR
+https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", NATURE TIME
+https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/ts-eu-w1-n2/playlist/amg00090-blueantmedia-naturetime-samsungfr/cb553d19726c678b98d43e67d8ef41a6da243cfc087a8d6933fb4b926bc10f41edbdf0c8fd38ad173f8f57d667656b554d66cf1cda7d1fc7c07ab141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7251db80148b61299bce8c37683f03409a5e5afba358b1ebe60e40893fa4b71a55c32c44e09f43c8821ca689d7099a5ed023f115c997f6d88719868ef3dc986d935c83e5911ce3e25ba18b3b94c89b73309003502c7c66c7d35d7ad35efc2a7053edebc3ff44f216dc8026801a47d3e226fce542e349b808b44283aca4ba9d39298976773a134584c3dafadd3037b874faaea9f97a6f8de41d7b53830ab2477c68c6a99b46ccab9df1c75df3be448ed68f313c336569751f27aaead654ebcaf18a34414f2c37038962929b78d726e7bcc9a41d0c53574da196548bd3970e702a77d7d10594300996e8cb9b8758049c345b0bbc358d0a4b3c8264253cc43de996395b8c24218c2172ae0b62ce11aaf864de8fefc82a77f5d2ce49fa2fc8b009d9f94be94e344b0dbef7630e111f3380a036436039f044e2d2d8e8385c53bbb99ea8b238526e1a1f400386e7a75fa8f485437b31ce5c216c716a65b50cc466d205094d6eea16c1a30471c529126f81833a4e517899d8bbe3d0812a250da919649b8e48b81104fb11f2f7520ed32450ff41/77/1920x1080_4716800/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", MY TIME MOVIE
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
+#EXTINF:0 type="stream" channelId="0000", MOVIESPHERE
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
+#EXTINF:0 type="stream" channelId="0000", MOVIESPHERE USA
+https://samsunguk-moviesphereuk-samsung-uk-s7xaa.amagi.tv/playlist/samsunguk-moviesphereuk-samsung-uk/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", NHK
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:0 type="stream" channelId="0000", PLAYTV
+https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8
+#EXTINF:0 type="stream" channelId="0000", RACER BRASIL
+https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="1333", RED BULL BR
+https://freqsyndlin.redbull.com/1026/rbtv/hls/avc/playlist.m3u8
+#EXTINF:0 type="stream" channelId="1333", RED BULL EUA
+https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", RECORD NEWS
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=7359
+#EXTINF:0 type="stream" channelId="0000", RUNTIME AÇÃO
+https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
+#EXTINF:0 type="stream" channelId="0000", RUNTIME COMÉDIA
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
+#EXTINF:0 type="stream" channelId="0000", RUNTIME CRIME
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864
+#EXTINF:0 type="stream" channelId="0000", RUNTIME ESPANTO
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865
+#EXTINF:0 type="stream" channelId="0000", RUNTIME FAMÍLIA
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5410
+#EXTINF:0 type="stream" channelId="0000", RUNTIME FILMES&TV 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153
+#EXTINF:0 type="stream" channelId="0000", RUNTIME ROMANCE
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
+#EXTINF:0 type="stream" channelId="2433", SBT
+https://aovivo.maissbt.com/indexMobile.m3u8
+#EXTINF:0 type="stream" channelId="0000", SBT NEWS
+https://sbtnews.maissbt.com/3.m3u8
+#EXTINF:0 type="stream" channelId="0000", SONY CHANNEL
+https://cdn-1.netplaygo.com.br/SONY_CHANNEL/tracks-v2a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="4458", SONY ONE CLASSIC
+https://spt-sonyoneclassicas-1-br.lg.wurl.tv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="2007", SONY ONE EMOÇÕES
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/2000.m3u8
+#EXTINF:0 type="stream" channelId="0000", SKY NEWS
+https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/stream04/streamPlaylist.m3u8
+#EXTINF:0 type="stream" channelId="0000", SPACE
+https://cdn-aovivo-atualplay.nxtv.com.br/SPACE/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", STINGRAY SPA
+https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:0 type="stream" channelId="3126", TRACE BRAZUCA
+https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
+#EXTINF:0 type="stream" channelId="1724", TRACE URBAN UK
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", TLC
+https://origin-01.bariguitelecom.com.br/TLC/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="0000", TNT
+https://cdn-aovivo-atualplay.nxtv.com.br/TNT/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", TRAVEL+
+https://origin-fast.b-cdn.net/TRAVEL_PLUS/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", WARNER
+https://cdn-aovivo-atualplay.nxtv.com.br/WARNER_CHANNEL/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", TOONCAST
+https://cdn-5.nxplay.com.br/TOONCAST/playlist.m3u8
+#EXTINF:0 type="stream" channelId="0000", URBAN KIDS
+https://cdn-aovivo-atualplay.nxtv.com.br/URBAN_KIDS/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", URBAN OTAKU
+https://cdn-aovivo-atualplay.nxtv.com.br/URBAN_OTAKU/index.m3u8
+#EXTINF:0 type="stream" channelId="0000", YUPI
+https://origin-01.bariguitelecom.com.br/YUPI/tracks-v1a1/mono.ts.m3u8
